@@ -1,4 +1,9 @@
-function Home() {
+interface HomeProps {
+  titulo: string;
+  texto: string;
+}
+
+function Home(props: HomeProps) {
   return (
     <>
       <div
@@ -34,7 +39,7 @@ function Home() {
                 fontWeight: "bold",
               }}
             >
-              Seja bem Vindo!
+              {props.titulo}
             </h2>
 
             <p
@@ -42,8 +47,9 @@ function Home() {
                 fontSize: "1.25rem",
               }}
             >
-              Expresse aqui seus pensamentos e opiniões
+              {props.texto}
             </p>
+
             <div
               style={{
                 display: "flex",
