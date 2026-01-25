@@ -34,7 +34,7 @@ function DeletarPostagem() {
 
     useEffect(() => {
         if (token === '') {
-            ToastAlerta('Você precisa estar logado', 'erro')
+            ToastAlerta('É necessário estar logado', 'erro')
             navigate('/')
         }
     }, [token])
@@ -55,13 +55,13 @@ function DeletarPostagem() {
                 }
             })
 
-            ToastAlerta('Postagem apagada com sucesso', 'sucesso')
+            ToastAlerta('Postagem apagada com exito', 'exito')
 
         } catch (error: any) {
             if (error.toString().includes('401')) {
                 handleLogout()
             }else {
-                ToastAlerta('Erro ao deletar a postagem.', 'erro')
+                ToastAlerta('Erro ao excluir a postagem.', 'erro')
             }
         }
 
@@ -78,7 +78,7 @@ function DeletarPostagem() {
             <h1 className='text-4xl text-center my-4'>Deletar Postagem</h1>
 
             <p className='text-center font-semibold mb-4'>
-                Você tem certeza de que deseja apagar a postagem a seguir?
+                Voce confirma a exclusao da postagem a seguir?
             </p>
 
             <div className='border flex flex-col rounded-2xl overflow-hidden justify-between'>

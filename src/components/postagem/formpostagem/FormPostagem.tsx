@@ -62,7 +62,7 @@ function FormPostagem() {
 
     useEffect(() => {
         if (token === '') {
-            ToastAlerta('Você precisa estar logado', 'erro')
+            ToastAlerta('É necessário estar logado', 'erro')
             navigate('/');
         }
     }, [token])
@@ -180,7 +180,7 @@ function FormPostagem() {
                     <select name="tema" id="tema" className='border p-2 border-slate-800 rounded' 
                         onChange={(e) => buscarTemaPorId(e.currentTarget.value)}
                     >
-                        <option value="" selected disabled>Selecione um Tema</option>
+                        <option value="" selected disabled>Escolha um Tema</option>
                         
                         {temas.map((tema) => (
                             <>

@@ -7,7 +7,7 @@ function Home() {
       <div className="bg-indigo-900 flex justify-center">
         <div className="container grid grid-cols-2 text-white">
           <div className="flex flex-col gap-4 items-center justify-center py-4">
-            <h2 className="text-5xl font-bold">Seja Bem Vinde!</h2>
+            <h2 className="text-5xl font-bold">Seja Bem Vinda!(o)</h2>
             <p className="text-xl">
               Expresse aqui os seus pensamentos e opiniões!
             </p>

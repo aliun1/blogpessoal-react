@@ -33,9 +33,9 @@ export function AuthProvider({ children }: AuthProviderProps) {
         setIsLoading(true)
         try {
             await login(`/usuarios/logar`, usuarioLogin, setUsuario)
-            ToastAlerta("Usuário foi autenticado com sucesso!", "sucesso")
+            ToastAlerta("Autenticação realizada com exito!", "exito")
         } catch (error) {
-            ToastAlerta("Os dados do Usuário estão inconsistentes!", "erro")
+            ToastAlerta("Os dados fornecidos estão divergentes!", "erro")
         }
         setIsLoading(false)
     }

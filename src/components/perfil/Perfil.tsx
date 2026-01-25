@@ -11,7 +11,7 @@ function Perfil() {
 
 	useEffect(() => {
 		if (usuario.token === "") {
-			ToastAlerta("Você precisa estar logado", "erro")
+			ToastAlerta("É necessário estar logado", "erro")
 			navigate("/")
 		}
 	}, [usuario.token])

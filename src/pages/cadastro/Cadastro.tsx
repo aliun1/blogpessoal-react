@@ -49,13 +49,13 @@ function Cadastro() {
 
       try {
         await cadastrarUsuario(`/usuarios/cadastrar`, usuario, setUsuario);
-        ToastAlerta("Usuário cadastrado com sucesso!", "sucesso");
+        ToastAlerta("Cadastro realizado com exito!", "exito");
       } catch (error) {
         ToastAlerta("Erro ao cadastrar o usuário!", "erro");
       }
     } else {
       ToastAlerta(
-        "Dados do usuário inconsistentes! Verifique as informações do cadastro.", "erro"
+        "Os dados fornecidos estão divergentes! Consulte os dados do cadastro.", "erro"
       );
       setUsuario({ ...usuario, senha: "" });
       setConfirmarSenha("");

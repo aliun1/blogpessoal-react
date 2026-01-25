@@ -79,9 +79,9 @@ function Login() {
           <hr className="border-slate-800 w-full" />
 
           <p>
-            Ainda não tem uma conta?{" "}
+            Não tem cadastro?{" "}
             <Link to="/cadastro" className="text-indigo-800 hover:underline">
-              Cadastre-se
+            Cadastre-se aqui
             </Link>
           </p>
         </form>

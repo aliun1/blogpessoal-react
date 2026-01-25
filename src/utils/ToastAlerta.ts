@@ -3,7 +3,7 @@ import { toast } from 'react-toastify';
 export function ToastAlerta(mensagem: string, tipo: string) {
     switch (tipo) {
             
-        case 'sucesso':
+        case 'exito':
             toast.success(mensagem, {
                 position: 'top-right',
                 autoClose: 2000,
